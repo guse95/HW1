@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Test_compose</string>
+
+    <string name="ButtonName">+</string>
+</resources>
