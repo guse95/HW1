@@ -8,6 +8,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.snapping.SnapPosition
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -115,6 +116,12 @@ private fun Myscreen() {
                         )
                         .fillMaxWidth()
                         .aspectRatio(1f)
+                        .clickable(
+                            onClick = {
+                                if (item + 1 == count)
+                                    count -= 1
+                            }
+                        )
                 ) {
                     Text(
                         text = item.toString(),
